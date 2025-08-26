@@ -1,0 +1,102 @@
+{
+  "transportadoras": {
+    "Fedex": {
+      "cor": "#800080",
+      "origens": {
+        "SP": [
+          "AM",
+          "PA",
+          "BA",
+          "MA",
+          "AP",
+          "RR",
+          "SE",
+          "PI",
+          "PE",
+          "PB",
+          "CE",
+          "AL",
+          "RN"
+        ],
+        "BA": [
+          "PA",
+          "BA",
+          "MA",
+          "AP",
+          "RR",
+          "SE",
+          "PI",
+          "PE",
+          "PB",
+          "CE",
+          "AL",
+          "RN",
+          "DF",
+          "AC",
+          "MS",
+          "SP",
+          "RS",
+          "SC",
+          "PR",
+          "RJ",
+          "MG",
+          "TO",
+          "MT",
+          "GO",
+          "RO",
+          "ES"
+        ]
+      }
+    },
+    "Amazon": {
+      "cor": "#00FFFF",
+      "origens": {
+        "SP": [
+          "DF",
+          "AC",
+          "MS"
+        ]
+      }
+    },
+    "Translovato": {
+      "cor": "#0000b0",
+      "origens": {
+        "SP": [
+          "RS",
+          "PR",
+          "SC",
+          "ES"
+        ]
+      }
+    },
+    "Favorita": {
+      "cor": "#FF0000",
+      "origens": {
+        "SP": [
+          "TO",
+          "MT",
+          "GO",
+          "RO"
+        ]
+      }
+    },
+    "Patrus": {
+      "cor": "#FFA500",
+      "origens": {
+        "SP": [
+          "RJ",
+          "MG"
+        ]
+      }
+    },
+    "RKM": {
+      "cor": "#ffff00",
+      "origens": {
+        "SP": [
+          "SP"
+        ]
+      }
+    }
+  },
+  "origem_padrao": "SP"
+}

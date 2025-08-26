@@ -1,0 +1,8 @@
+pandas
+geopandas
+matplotlib
+plotly
+kaleido
+openpyxl
+tkinter
+pyinstaller

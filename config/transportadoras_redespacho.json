@@ -1,0 +1,55 @@
+{
+  "transportadoras": {
+    "Fedex": {
+      "cor": "#800080",
+      "origens": {
+        "BA": [
+          "AC",
+          "AL",
+          "AM",
+          "AP",
+          "BA",
+          "CE",
+          "DF",
+          "ES",
+          "GO",
+          "MA",
+          "MG",
+          "MS",
+          "MT",
+          "PA",
+          "PB",
+          "PE",
+          "PI",
+          "PR",
+          "RJ",
+          "RN",
+          "RO",
+          "RR",
+          "RS",
+          "SC",
+          "SE",
+          "SP",
+          "TO"
+        ]
+      }
+    },
+    "Amazon": {
+      "cor": "#00FFFF",
+      "origens": {
+        "SP": [
+          "AC",
+          "DF",
+          "MS"
+        ]
+      }
+    }
+  },
+  "redespachos": {
+    "AC": [
+      "Fedex",
+      "Amazon"
+    ]
+  },
+  "origem_padrao": "BA"
+}
